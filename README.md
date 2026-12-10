@@ -1,47 +1,42 @@
-# Mac 触发角 · 安装分发
+# Mac 触发角
 
-让能够在本机执行命令的 AI 客户端下载、安装或更新 Mac 触发角成品应用。应用提供剪贴板历史、截图／钉图、文件中转站与触发角设置；安装后独立运行，不依赖 AI 客户端常驻。
+原生 macOS 菜单栏应用，把屏幕角落变成剪贴板历史、截图／钉图和文件中转站的快捷入口。
 
-## 给用户的入口
+## 下载成品应用
 
-把 [SKILL.md](SKILL.md) 文件交给支持本机命令执行的 AI 客户端，并说：
+**[⬇ 下载 Mac 触发角 3.6.4（Apple Silicon）](https://github.com/frankye970227/mac-hot-corner/releases/download/v3.6.4-preview.1/MacHotCorner-macos-arm64.zip)**
 
-> 请按照这个 Skill 帮我安装 Mac 触发角，并检查首次启动。
+[全部版本](https://github.com/frankye970227/mac-hot-corner/releases) · [本版说明](https://github.com/frankye970227/mac-hot-corner/releases/tag/v3.6.4-preview.1) · [SHA256 校验清单](https://github.com/frankye970227/mac-hot-corner/releases/download/v3.6.4-preview.1/SHA256SUMS)
 
-也可把完整 Skill 文件夹装进客户端支持的技能目录。豆包、WorkBuddy、Codex 等客户端的能力和技能入口不同；只有网页聊天、无法操作本机文件或执行 Shell 的环境不能代装 App。不要把远端服务器上的安装当作用户电脑已安装。
+当前支持 **Apple Silicon（M 系列芯片）、macOS 13 或更新版本**。下载的是预构建 App，无需编译或安装开发工具。
 
-当前提供 **3.6.4（117）Apple Silicon 预览版，macOS 13+**，使用开发签名，尚未公证。安装助手默认只选择正式稳定版；当前没有正式版时会停止，说明预览版状态，由用户明确选择是否继续。不会静默降级到预览版。
+## 安装与打开
 
-[所有成品下载与版本说明](https://github.com/frankye970227/mac-hot-corner-installer/releases)。不需要安装 Xcode、Homebrew、Python、Node、Git 或 GitHub 账号。
+1. 下载上方 ZIP 并解压，得到 `MacHotCorner.app`。
+2. 将 App 拖入“应用程序”；没有系统目录写权限时可放入个人 `~/Applications`。
+3. 双击打开。它在菜单栏运行，没有常驻 Dock 图标。
 
-## 装好后在哪里打开
+当前 3.6.4（117）为开发签名、尚未 Apple 公证的预览版。首次打开**若被 macOS 拦截**，核对来源后按系统提示到“系统设置 → 隐私与安全性 → 仍要打开”手动确认。是否允许由系统和设备政策决定。[Apple 打开应用说明](https://support.apple.com/zh-cn/102445)
 
-- 默认放在 `/Applications/Mac 触发角.app`；没有写权限时使用 `~/Applications/Mac 触发角.app`，助手会报告实际路径，已有标准位置安装会复用。
-- 在 Finder 的“应用程序”中双击，或按 `⌘ 空格`，输入“Mac 触发角”打开。它是菜单栏应用，没有常驻 Dock 图标。
-- 正常首次启动时会尝试默认启用“登录时自动启动”。macOS 需要确认时请在“系统设置 → 通用 → 登录项”完成；用户之后主动关闭会被保留，升级不会反复打开。
-- 关机再登录后，登录项获准且保持开启时会自动运行。手动点击“退出 Mac 触发角”只结束当前运行，想马上再用时从应用程序或 Spotlight 重新打开。
-- 截图功能需要 macOS 的屏幕录制权限。系统授权与登录项确认由用户完成，安装器不修改隐私权限或系统触发角设置。
+安装后可在 Finder“应用程序”中打开，或用 Spotlight 搜索“Mac 触发角”／“MacHotCorner”。正常首次启动会尝试默认启用“登录时自动启动”，系统要求批准时到“系统设置 → 通用 → 登录项”完成。用户之后主动关闭的选择会保留；登录项获准并保持开启时，开机登录会自动运行。手动退出后也可随时搜索重开。
 
-预览版首次打开可能被 macOS 拦截。核对来源后，按系统实际提示到“系统设置 → 隐私与安全性 → 仍要打开”手动确认（若设备政策允许）。安装器不清除隔离标记、不关闭 Gatekeeper、不添加信任证书。若提示恶意软件、证书吊销或应用损坏，应停止打开并反馈，不把这些提示当作普通确认。[Apple 的安全打开应用说明](https://support.apple.com/en-us/102445)
+截图功能需要屏幕录制权限，按实际功能提示在系统设置中授权。
 
-## 安装与更新规则
+## 功能
 
-完整文件夹可以运行 `bash scripts/install.sh`；只提供一个 SKILL.md 时，里面包含固定提交和 SHA256 的引导地址。
+- 剪贴板历史：找回并再次复制先前内容。
+- 截图与钉图：区域截图、标注、连续裁切和悬浮参考。
+- 文件中转站：拖入暂存，整行多选／全选，将所选文件复制到指定文件夹；移除列表项会保留原文件。
+- 触发角设置：为每个屏幕角绑定工具，或沿用 macOS 系统动作。
 
-明确选用当前预览版后运行：
+## 下载文件
 
-```sh
-bash scripts/install.sh --version v3.6.4-preview.1 --allow-preview
-```
+每个应用版本的 Releases 附件包含：
 
-安装器每次解析同一次 Release 的固定 tag，校验 `SHA256SUMS`、`app-release.json`、ZIP、App 身份、版本、架构与代码签名，再暂存和替换。遇到运行中 App、未知目标、下载损坏或校验失败会停止；不覆盖运行中的应用，不上传用户数据，不自动下载私有源码编译。更新保留 App 包之外的用户设置和文件。
+| 文件 | 用途 |
+| --- | --- |
+| `MacHotCorner-macos-arm64.zip` | 成品 App |
+| `app-release.json` | 版本、架构、签名状态及 ZIP 校验值 |
+| `SHA256SUMS` | 下载文件的 SHA256 校验清单 |
 
-## 仓库与发布者分工
-
-这个**公开仓库**只维护便携安装 Skill、安装器、测试和发布工具。应用源码在独立私有仓库维护，不复制到此仓库；成品 App 仅作为 GitHub Releases 附件分发，不放进 Git 历史。
-
-Skill 版本独立于 App 版本。修改安装流程才需要更新 Skill；发布新 App 时上传同版 ZIP、manifest 和校验清单即可。默认 `/releases/latest` 只供正式 App 使用；Skill 单独发版不抢占该入口。预览必须是 prerelease，不能标为 latest。
-
-当前公开预览包排除了来源／再分发权限尚未确认的可选沙漠壁纸，使用应用现有的屏幕预览回退绘图。第三方说明及 SnipSnap MIT 许可随 App 保留；公开下载不代表应用源码开源。此仓库的公开可见性也不等于授予所有内容开源许可；应用权利与第三方许可分别适用。
-
-发布者流程与附件格式见 [maintainer/RELEASING.md](maintainer/RELEASING.md)。
+本仓库用于成品下载和版本发布，应用源码独立私有维护。第三方说明和 SnipSnap MIT 许可随 App 保留。

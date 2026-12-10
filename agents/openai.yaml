@@ -1,4 +1,0 @@
-interface:
-  display_name: "Mac 触发角安装助手"
-  short_description: "让 AI 下载并安装 Mac 触发角成品应用，保留设置并检查首次启动与登录自启"
-  default_prompt: "请使用 $mac-hot-corner-installer 帮我安装 Mac 触发角，并检查首次启动和登录自启。"
