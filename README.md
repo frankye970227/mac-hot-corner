@@ -8,7 +8,7 @@
 
 [全部版本](https://github.com/frankye970227/mac-hot-corner/releases) · [本版说明](https://github.com/frankye970227/mac-hot-corner/releases/tag/v3.6.4-preview.1) · [SHA256 校验清单](https://github.com/frankye970227/mac-hot-corner/releases/download/v3.6.4-preview.1/SHA256SUMS)
 
-当前支持 **Apple Silicon（M 系列芯片）、macOS 13 或更新版本**。下载的是预构建 App，无需编译或安装开发工具。
+仅支持 **Apple Silicon（M 系列芯片）、macOS 13 或更新版本**，**不支持 Intel Mac**。下载的是预构建 App，无需编译或安装开发工具。
 
 ## 安装与打开
 
