@@ -1,4 +1,4 @@
-# 触控桥（Mac 触发角）
+# Mac 触发角
 
 原生 macOS 菜单栏应用，把屏幕角落变成剪贴板历史、截图／钉图和文件中转站的快捷入口。
 
@@ -26,7 +26,7 @@
 
 把下面整段交给能在本机执行命令的 AI 客户端：
 
-> 请在我的这台 Mac 上安装或更新并启动“触控桥（Mac 触发角）App”。先检查 RedSkill 商店；未安装则按 https://redskill.xiaohongshu.net/install.md 安装。然后安装或复用 mac-corner 技能，直接读取实际安装目录中的 SKILL.md 和随包脚本，在同一轮继续完成 App 安装，不要停在“技能已安装”，无需我再回复“立即安装”。每次查询官方 GitHub Releases 最新公开正式版，保留原有设置。已有 Skill 也要检查 App 更新。遇到必须人工处理的系统授权或实际执行错误时，再说明具体需要我做的一步。
+> 请在我的这台 Mac 上安装或更新并启动“Mac 触发角App”。先检查 RedSkill 商店；未安装则按 https://redskill.xiaohongshu.net/install.md 安装。然后安装或复用 mac-corner 技能，直接读取实际安装目录中的 SKILL.md 和随包脚本，在同一轮继续完成 App 安装，不要停在“技能已安装”，无需我再回复“立即安装”。每次查询官方 GitHub Releases 最新公开正式版，保留原有设置。已有 Skill 也要检查 App 更新。遇到必须人工处理的系统授权或实际执行错误时，再说明具体需要我做的一步。
 
 **App 与 Skill 分别维护。** App 的新正式版沿用下面的附件格式发布后，同一份 Skill 会实时查询并安装最新正式版，无需随每次 App 更新重新安装或更新 Skill。只有安装流程或附件约定改变时才需要维护 Skill。
 
